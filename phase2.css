@@ -1,0 +1,30 @@
+.fitGrid,.fitInputs,.samplePair{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:center;margin-bottom:12px}
+.fitInputs{gap:9px;text-align:center;margin:0}
+.fitInputs>div,.fitGrid>div{min-width:0;align-self:start}
+.fitInputs small{margin:9px 0}
+#subject,#fabric{height:216px;width:100%;object-fit:contain;background:var(--stone);border-radius:14px}
+#fabric{display:flex;align-items:center;padding:12px;gap:3px;justify-content:center}
+#fabric img{min-width:0;max-width:100%;max-height:100%;object-fit:contain}
+.fitGrid label{margin:0 0 14px}
+.consent{padding:14px;background:#f8f0f3;border-radius:13px;margin-top:14px}
+.consent label{margin:0;align-items:start;cursor:pointer}
+.consent small{margin:6px 0 0 25px}
+.consent input{flex-shrink:0}
+dialog .actions{margin-top:16px}
+dialog .actions button{min-height:46px}
+button:disabled{opacity:.48;cursor:default}
+#runStatus:not(:empty),#recognition:not(:empty){padding:10px 12px;border-radius:12px;margin-top:12px;font-size:.9rem;background:var(--stone)}
+#runStatus.busy:before{content:'';display:inline-block;width:11px;height:11px;border:2px solid #d2b8bf;border-top-color:var(--wine);border-radius:50%;margin-right:8px;animation:spin .85s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+#recognition span{display:flex;gap:6px;align-items:center;font-weight:600;color:var(--wine)}
+progress{height:7px;width:100%;accent-color:var(--wine)}
+.choices,.comparison>div{display:flex;gap:5px;flex-wrap:wrap;justify-content:center;margin:9px 0}
+.choices{justify-content:start}
+.choices button,.comparison button{background:white;border-radius:60px;border:1px solid var(--line);padding:6px 13px;font-size:.86rem}
+.choices .picked,.comparison .picked{background:var(--wine);color:#fff}
+.comparison img{display:block;height:min(53dvh,540px);width:100%;background:var(--stone);object-fit:contain;border-radius:14px}
+.samplePair{gap:10px;text-align:center;margin-bottom:16px}
+.samplePair img{width:100%;border-radius:13px;display:block}
+.fitPanel .text{font-size:.88rem}
+@media(max-width:600px){.fitGrid{grid-template-columns:100%;gap:4px}.fitGrid label{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;gap:10px}.fitGrid select{width:60%;margin:0}#subject,#fabric{height:19dvh}.consent{padding:10px}.consent small{margin-left:0}dialog .actions{gap:8px}dialog .actions button{padding:0 9px;font-size:.86rem}.fitPanel section{padding:14px}.fitPanel .head{margin-bottom:11px}}
+@media(max-width:376px){.fitPanel .actions{flex-direction:column}.fitPanel .actions button{width:100%}}
